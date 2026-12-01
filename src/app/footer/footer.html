@@ -1,0 +1,9 @@
+<div style="display: flex;">
+    @if (paginaEnLaQueEsta.includes("monitores") == true) {
+        <button style="border: 0; width: 50%; display: flex; align-items: center; justify-content: center; gap: 10px;" onclick="window.location.href='/actividades'"><embed src="/icono_calendario_gris.png"><h1>ACTIVIDADES</h1></button>
+        <button style="border: 0; border-top: 10px solid; border-color: #D25B5B; width: 50%; display: flex; align-items: center; justify-content: center; gap: 10px; color: #D25B5B;" onclick="window.location.href='/monitores'"><embed src="/icono_persona_naranja.png"><h1>MONITORES</h1></button>
+    } @else {
+        <button style="border: 0; border-top: 10px solid; border-color: #D25B5B; width: 50%; display: flex; align-items: center; justify-content: center; gap: 10px; color: #D25B5B;" onclick="window.location.href='/actividades'"><embed src="/icono_calendario_naranja.png"><h1>ACTIVIDADES</h1></button>
+        <button style="border: 0; width: 50%; display: flex; align-items: center; justify-content: center; gap: 10px;" onclick="window.location.href='/monitores'"><embed src="/icono_persona_gris.png"><h1>MONITORES</h1></button>
+    }
+</div>
