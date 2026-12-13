@@ -1,8 +1,10 @@
 import { Component } from '@angular/core';
 import { DatePipe } from '@angular/common';
+import { ComponenteActividades } from '../componente-actividades/componente-actividades';
+import { ɵEmptyOutletComponent } from '@angular/router';
 
 @Component({
-  imports: [DatePipe],
+  imports: [DatePipe, ComponenteActividades],
   selector: 'app-pagina-actividades',
   styleUrl: './pagina-actividades.css',
   templateUrl: './pagina-actividades.html',

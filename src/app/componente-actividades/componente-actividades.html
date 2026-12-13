@@ -1,0 +1,48 @@
+<div>
+    <p>10:00 <br> 11:30</p>
+    <!--actividad de esa hora-->
+    <div style="border: 1px;">
+        @if (1 != null) { <!--Esto debe chequear si hay datos de esa fecha o no, cambiar el 1 por el objeto que tendra los datos de la actividad de API-->
+            <p>Actividad de 10:00 a 11:30</p>
+        } @else {
+            <div style="background-color: green; display: flex;">
+                <h1 style="color: white;">FREE</h1>
+                <button (click)="crear()"><embed src="/icono_sumar.png"></button>
+            </div>
+        }
+        <button (click)="borrar()"><embed src="/icono_eliminar.png"></button>
+        <button (click)="editar()"><embed src="/icono_lapiz.png"></button>
+    </div>
+    <p>13:30 <br> 15:00</p>
+    <!--actividad de esa hora-->
+    <div style="border: 1px;">
+        @if (1 == 1) {
+            <p>Actividad de 13:30 a 15:00</p>
+        } @else {
+            <div style="background-color: green; display: flex;">
+                <h1 style="color: white;">FREE</h1>
+                <button (click)="crear()"><embed src="/icono_sumar.png"></button>
+            </div>
+        }
+        <button (click)="borrar()"><embed src="/icono_eliminar.png"></button>
+        <button (click)="editar()"><embed src="/icono_lapiz.png"></button>
+    </div>
+    
+    <p>17:30 <br> 19:00</p>
+    <!--actividad de esa hora-->
+    <div style="border: 1px;">
+        @if (1 == 1) {
+            <p>Actividad de 17:30 a 19:00</p>
+        } @else {
+            <div style="background-color: green; display: flex;">
+                <h1 style="color: white;">FREE</h1>
+                <button (click)="crear()"><embed src="/icono_sumar.png"></button>
+            </div>
+        }
+        <button (click)="borrar()"><embed src="/icono_eliminar.png"></button>
+        <button (click)="editar()"><embed src="/icono_lapiz.png"></button>
+    </div>
+
+    <!--Botones para poner-->
+    
+</div>
